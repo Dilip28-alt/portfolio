@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0px;
+            font-family: sans-serif;
+            color: red;
+        }
+
+        .navbar {
+            background-color: rgb(26, 28, 26);
+            display: flex;
+            align-items: center;
+            padding: 1% 5%;
+            color: white;
+        }
+
+        .logo-container {
+            display: flex;
+            line-height: 0.3;
+            align-items: center;
+            width: 50;
+
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-evenly;
+            width: 70%;
+
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .about-container {
+            display: flex;
+            background-color: rgb(67, 66, 66);
+            justify-content: space-evenly;
+            padding: 2% 0%;
+            color: aliceblue;
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings: "wdth" 100;
+        }
+
+        .about span {
+            color: rgb(68, 255, 47);
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .about {
+            margin-right: 20%;
+        }
+
+        .about-links button {
+            background-color: inherit;
+            padding: 10px;
+            margin-right: 10px;
+            color: white;
+            border: 1px solid white;
+            border-radius: 3px;
+        }
+
+        .about-links button:hover {
+            background-color: rgb(6, 197, 6);
+            border: none;
+        }
+
+        h2 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .intro {
+            margin-left: 2%;
+        }
+        .project-container{
+            background-color: black;
+            padding: 2% 5%;
+            color: white;
+
+        }
+        .project-container h1{
+            text-align: center;
+        }
+        .card-container{
+            display: flex;
+            gap: 20px;
+
+        }
+        .card{
+            border: 1px solid rgba(245, 245, 245, 0.662);
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .card-container img{
+            width: 100%;
+        }
+        .card p{
+            font-size: 0.8rem;
+            color:rgba(255, 255, 255, 0.603)
+        }
+        .card button{
+            background-color: inherit;
+            color: rgb(15, 228, 15);
+            cursor: pointer;
+            border: 1px solid rgba(247, 246, 245, 0.799);
+            padding: 10px;
+        }
+        .education-container{
+            background-color: rgba(0, 0, 0, 0.863);
+            color: white;
+            padding: 4% 5%;
+        }
+        h1{
+            margin: 0px;
+        }
+        .education-container h1{
+            text-align: center;
+            color: white;
+        }
+        table, th, tr, td{
+            border:1px solid white;
+            border-collapse: collapse;
+            padding: 10px;
+             
+
+        }
+        table{
+            width: 100%;
+        }
+        th{
+            background-color: rgb(9, 204, 9);
+        }
+
+        .what{
+            border: 1px solid white;
+            padding: 10px;
+        }
+
+        .achievements-contact-container{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(0, 0, 0);
+            color: white;
+            line-height: 1.5;
+            padding: 2% 5%;
+        }
+
+        .contact-container a{
+            text-decoration: none;
+            color: white;
+        
+        }
+
+        .dec{
+            display:flex;
+            justify-content: space-between;
+            background-color: rgb(0, 0, 0);
+            color: white;
+            padding: 2% 5%;
+        }
+
+        .what{
+            border:1px solid blue;
+            padding: 15px;
+            margin:10px;
+            width:11%;
+            border-radius: 10px;
+        }
+
+        .what h3{
+            text-align: center;
+            
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPDpD4-aO6WsKV1m1yyRFNd9z0z2LeVdqacAM1KOD3scCLGkYUe0goqEqL&s=10"
+                alt="logo" width="25%" />
+            <div class="intro">
+                <h1>Kokkera Dileep Kumar</h1>
+                <p>Web developer | Student</p>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="#101">About me</a>
+            <a href="">Achievements</a>
+            <a href="">Education</a>
+            <a href="">Projects</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+
+
+    <div class="about-container">
+        <div class="about">
+            <h1 id="101">About Me</h1>
+            <h2>I am <span>Dileep</span><br />I write clean programs</h2>
+            <p>I am a web developer. I have done projects in front end <br> and how to connect to the server</p>
+            <div class="about-links">
+                <a href=""><button>View Project</button></a>
+                <a href=""><button><i class="fa-solid fa-download"></i>Download CV</button></a>
+            </div>
+        </div>
+        <img src="IMG_20260513_175440.png" alt="logo" width="20%" />
+    </div>
+
+
+    <div class="what">
+        <h3>Web Design</h3>
+    <P>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste, veritibus accusamus, sunt similique voluptates 
+    </P>
+    </div>    
+    
+
+    
+    <div class="project-container">
+        <h1>Projects</h1>
+        <div class="card-container">
+            <div class="card">
+                <img src="https://img.magnific.com/free-vector/flat-design-colored-portfolio-template_23-2149215470.jpg?semt=ais_hybrid&w=740&q=80">
+                <h3>Student Portifolio</h3>
+
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Minima, quas nisi? Aspernatur mollitia </p>
+                <a href=""><button>View project</button></a>
+            </div>
+            <div class="card">
+                <img src="https://img.magnific.com/free-vector/flat-design-colored-portfolio-template_23-2149215470.jpg?semt=ais_hybrid&w=740&q=80">
+                <h3>Online Shopping</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Minima, quas nisi? Aspernatur m</p>
+                <a href=""><button>View project</button></a>
+            </div>
+            <div class="card">
+                <img src="https://img.magnific.com/free-vector/flat-design-colored-portfolio-template_23-2149215470.jpg?semt=ais_hybrid&w=740&q=80">
+                <h3>ATM</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Minima, quas nisi? Aspernatur mollitia </p>
+                <a href=""><button>View project</button></a>
+            </div>
+        </div>
+
+    </div>
+    <div class="education-container">
+        <h1>Education</h1>
+        <table border="3px" style="border-collapse: collapse;" >
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Location</th>
+            </tr>
+
+            <tr>
+                <td>SSC</td>
+                <td>SVBK</td>
+                <td>2016</td>
+                <td>guntur</td>
+            </tr>
+
+            <tr>
+                <td>B.tech</td>
+                <td>VVIT</td>
+                <td>2019-2023</td>
+                <td>Nambur</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <div class="achievements-contact-container">
+        <div class="achievements-container">
+        <h1>Achievements</h1>
+            <ul type="square"><!--type =  disc circle square none -->
+                <li>Completed HTML Fundamentals.</li>
+                <li>Built small projects using html</li>
+                <li>Consistently learning and improving every day</li>
+                <li>Practice Problem Solving</li>
+            </ul>
+        </div>
+        
+
+    <div class="contact-container">
+            
+        <h1>Contact</h1>
+        <div>
+            <i class="fa-solid fa-envelope"></i> Email:
+            <a href="mailto:cdskmskmdoa@gmail.com">cdskmskmdoa@gmail.com</a>
+        </div> 
+        
+
+        <div>
+            <i class="fa-brands fa-github"></i> Github:
+            <a href="https://github.com/git1234djodj" target="_blank">git1234djodj</a>
+        </div>
+
+        <div>
+            <i class="fa-brands fa-linkedin"></i> Linkedin:
+            <a href="https://linkedin.com/in/username" target="_blank  ">linkedin.com/in/username</a>
+        </div>
+
+       <div>
+            <i class="fa-solid fa-phone"></i> Phone:
+            <a href="tel:1234567890">123-456-7890</a>
+        </div>
+
+    </div>
+    </div>
+
+    <div class="declaration">
+        <h1>Declaration</h1>
+        <div class="dec">
+            <p>I hereby declare that the information provided in this portfolio is true and correct to the best of my knowledge.</p>
+        <p>-- Kokkera Dileep Kumar</p>
+        </div>
+        
+        
+    </div>
+
+
+</body>
+</html>
+
